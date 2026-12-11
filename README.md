@@ -30,10 +30,6 @@ una vez dado permiso de ejecucion basta con darle doble click
 
 -------------------------
 
-El proceso fue hecho en Linux Mint 22.3 kernel 7.0.0-44, pero deberia funcionar en cualquier distro (Ubuntu, Fedora, Arch, openSUSE, Debian, CentOS, etc.) de manera normal, los unicos requisitos son FUSE y glibc.
-
--------------------------
-
 ## Compatibilidad
 
 El proceso se realizó en Linux Mint 22.3 (kernel 7.0.0-44), pero debería funcionar en cualquier distribución (Ubuntu, Fedora, Arch, openSUSE, Debian, CentOS, etc.). Los únicos requisitos son FUSE y glibc.
